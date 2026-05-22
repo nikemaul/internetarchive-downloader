@@ -6,7 +6,7 @@ idna==3.4
 internetarchive==3.5.0
 jsonpatch==1.33
 jsonpointer==2.4
-requests==2.31.0
+requests==2.33.0
 schema==0.7.5
 tqdm==4.66.1
 urllib3==2.0.6
